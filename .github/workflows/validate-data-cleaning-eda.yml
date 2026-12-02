@@ -1,4 +1,4 @@
-name: Validate Day 1 notebook
+name: Validate Assignment 01 - Data Cleaning and EDA
 on:
   push:
     branches: [main, fix/day1-cleanup]
@@ -43,7 +43,7 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: day1-executed
+          name: data-cleaning-eda-executed
           path: |
             notebook/final_analysis.ipynb
             data/mumbai_rentals_cleaned.csv
